@@ -1,0 +1,152 @@
+═══════════════════════════════════════════════════════════════
+   APLIKASI WEBVIEW - DUNGEON ORDAL GAMES
+   Status: ✅ SIAP DIGUNAKAN
+═══════════════════════════════════════════════════════════════
+
+📱 APLIKASI SUDAH DIBUAT!
+
+Fitur yang sudah ada:
+✅ WebView untuk https://dugeonordalgames.pages.dev/
+✅ Ringan dan smooth (optimized)
+✅ Internet & file access enabled
+✅ Loading animation cantik
+✅ Tombol Home & Reload
+✅ Back button support
+✅ Icon aplikasi di assets/icon/icon.png
+
+═══════════════════════════════════════════════════════════════
+📋 CARA BUILD APK
+═══════════════════════════════════════════════════════════════
+
+🔧 LANGKAH 1: Install Android SDK (jika belum)
+   
+   Download & Install Android Studio:
+   https://developer.android.com/studio
+   
+   Setelah install, buka Android Studio:
+   Tools > SDK Manager > Install Android SDK
+   
+   Set environment variable ANDROID_HOME:
+   C:\Users\User\AppData\Local\Android\Sdk
+
+───────────────────────────────────────────────────────────────
+
+🚀 LANGKAH 2: Build APK
+
+   Buka PowerShell/CMD, ketik:
+   
+   cd "c:\Users\User\Desktop\ordal-game\dugeon"
+   flutter build apk --release --split-per-abi
+   
+   Hasil APK ada di:
+   build\app\outputs\flutter-apk\
+   
+   File APK:
+   - app-arm64-v8a-release.apk (~18 MB) ← Untuk HP modern
+   - app-armeabi-v7a-release.apk (~15 MB) ← Untuk HP lama
+
+───────────────────────────────────────────────────────────────
+
+📱 LANGKAH 3: Install ke HP
+
+   1. Copy file APK ke HP
+   2. Buka file APK di HP
+   3. Izinkan "Install from Unknown Sources"
+   4. Install & jalankan!
+
+═══════════════════════════════════════════════════════════════
+🧪 TESTING (Optional)
+═══════════════════════════════════════════════════════════════
+
+Untuk test di emulator/device sebelum build:
+
+flutter run
+
+Aplikasi akan langsung jalan di device yang terkoneksi.
+
+═══════════════════════════════════════════════════════════════
+📚 DOKUMENTASI LENGKAP
+═══════════════════════════════════════════════════════════════
+
+Baca file ini untuk info lebih detail:
+
+1. SUMMARY.md 
+   → Ringkasan fitur & quick start
+
+2. BUILD_INSTRUCTIONS.md
+   → Panduan lengkap build & troubleshooting
+
+3. README_WEBVIEW.md
+   → Dokumentasi teknis aplikasi
+
+═══════════════════════════════════════════════════════════════
+🎨 CUSTOMIZATION
+═══════════════════════════════════════════════════════════════
+
+Ganti Icon:
+   Taruh icon baru (PNG 512x512) di:
+   assets/icon/icon.png
+
+Ganti URL Website:
+   Edit lib/main.dart baris 101 & 110
+
+Ganti Warna Tema:
+   Edit lib/main.dart baris 27
+
+═══════════════════════════════════════════════════════════════
+❓ TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+Error "Android SDK not found":
+   → Install Android Studio & set ANDROID_HOME
+
+Build gagal:
+   → Run: flutter clean
+   → Run: flutter pub get
+   → Build lagi
+
+APK tidak bisa install:
+   → Enable "Unknown Sources" di setting HP
+   → Pastikan pilih APK yang sesuai HP
+
+WebView tidak load:
+   → Cek koneksi internet
+   → Cek URL website masih aktif
+
+═══════════════════════════════════════════════════════════════
+📊 INFO TEKNIS
+═══════════════════════════════════════════════════════════════
+
+Ukuran APK (setelah build):
+   • arm64-v8a: ~18 MB (HP modern, recommended)
+   • armeabi-v7a: ~15 MB (HP lama)
+   • Fat APK: ~40 MB (semua tipe HP)
+
+Requirements:
+   • Android 5.0+ (API 21+)
+   • Internet connection
+   • ~20 MB storage space
+
+Performance:
+   • Fast loading dengan cache
+   • Smooth animation
+   • Minimal battery usage
+   • No lag
+
+═══════════════════════════════════════════════════════════════
+✅ CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+Sebelum build, pastikan:
+☑ Flutter sudah terinstall (flutter --version)
+☑ Android SDK sudah terinstall
+☑ Icon aplikasi sudah ada di assets/icon/icon.png
+☑ Internet terkoneksi (untuk download dependencies)
+
+═══════════════════════════════════════════════════════════════
+
+Selamat menggunakan aplikasi! 🎮✨
+
+Jika ada masalah, buka BUILD_INSTRUCTIONS.md untuk panduan lengkap.
+
+═══════════════════════════════════════════════════════════════
