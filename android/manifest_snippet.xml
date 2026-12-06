@@ -1,0 +1,17 @@
+<!-- android/app/src/main/AndroidManifest.xml -->
+<!-- 1. Izin internet (di luar <application>) -->
+<uses-permission android:name="android.permission.INTERNET"/>
+
+<!-- 2. Di dalam <application>, tambahkan: -->
+<meta-data
+    android:name="asset_statements"
+    android:resource="@string/asset_statements" />
+
+<!-- 3. Di dalam <queries> (di luar <application>) agar browser terdeteksi -->
+<queries>
+    <intent>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="https"/>
+    </intent>
+</queries>

@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.example.dugeon_twa",
+    "sha256_cert_fingerprints": ["GANTI:SHA256:DARI:PLAY_CONSOLE:APP_SIGNING"]
+  }
+}]

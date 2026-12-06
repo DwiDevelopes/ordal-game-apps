@@ -1,0 +1,7 @@
+// android/app/build.gradle(.kts) -> tambahkan di dependencies { }
+// Groovy:
+implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+// Kotlin DSL:
+implementation("com.google.androidbrowserhelper:androidbrowserhelper:2.5.0")
+
+// minSdk minimal 21

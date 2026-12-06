@@ -1,0 +1,5 @@
+# Tambahkan ke pubspec.yaml project Flutter kamu
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.9.0   # hanya untuk fallback bila TWA/Chrome tidak tersedia
